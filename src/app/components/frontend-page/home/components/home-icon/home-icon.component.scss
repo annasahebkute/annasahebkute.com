@@ -1,0 +1,202 @@
+.icon {
+    position: relative;
+    min-height: 700px;
+    margin-top: 30px;
+}
+.icon .content-box {
+    margin-top: 20px;
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #ffffffad;
+}
+
+.split {
+    height     : 100%;
+    width      : 50%;
+    position   : absolute;
+    z-index    : 1;
+    top        : 0;
+    overflow-x : hidden;
+    padding-top: 20px;
+}
+.centered {
+    position  : absolute;
+    top       : 50%;
+    left      : 50%;
+    transform : translate(-50%, -50%);
+    text-align: center;
+}
+.title-box {
+    color         : #fff;
+    text-transform: uppercase;
+    font-size     : 50px;
+    font-weight   : bold;
+}
+.sub-title-box {
+    color      : #fff;
+    font-size  : 20px;
+    font-weight: normal;
+}
+.content-box {
+    font-size: 13px;
+    color    : #fff;
+}
+.viewdetail{
+    display: block;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border: 2px solid #fff;
+    background-size: 24px;
+    padding: 6px;
+}
+.right {
+    right           : 0;
+    background-color: #FBF1F1;
+}
+.griant-st {
+    background-color: #FBF1F1;
+}
+.left {
+    left      : 0;
+    // background-color:#EE5253;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Ficon_bg.svg?alt=media&token=19428979-bac9-4c12-a48b-696aa5722474), radial-gradient(circle, rgba(236,59,60,1) 0%, rgba(172,43,54,1) 100%);
+    background-size: 104%, 100%;
+    background-position: 0px -20px;
+
+}
+.sighn{
+    position: absolute;
+    bottom: -120px;
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+.ann-icone-ord{
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: -110px;
+}
+.portfolio-icon{
+    min-height: 310px;
+    height: 200px;
+}
+.iconBox{
+    background: linear-gradient(111.16deg, #FDF2F2 -15.65%, #F3D8E5 114.97%);
+    border-radius: 40px;
+    padding: 90px;
+    background: linear-gradient(111deg, rgba(176, 226, 116, 0.04) -15.65%, rgba(43, 184, 136, 0.27) 114.97%);
+    border: 1px solid #f0f9f6e0;
+}
+.icon-main{
+    text-align: center;
+}
+.centerItem{
+    align-items: center;
+}
+.icon-content{
+    text-align: left;
+    margin-left: 30px;
+}
+.icon-content h2
+{
+    color: #34334B;
+    font-size: 55px;
+    font-weight: bold;
+}
+.icon-content h3
+{
+    color: #34334B;
+    font-size: 30px;
+    font-weight: 400;
+}
+.icon-content p
+{
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 0;
+}
+.icon-content .view-more-st{
+    border: 1px solid #2179D2;
+    padding: 15px 40px;
+    border-radius: 40px;
+    color: #2179D2;
+    margin-top: 1px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+}
+.icon-content .view-more-st:hover{
+    background-color: #2179D2;
+    color: #fff;
+    box-shadow: 1px 21px 41px #2179d23d;
+}
+.icon-content .view-more-st:hover svg path{
+    fill: #fff;
+}
+.view-more-st{
+    svg{
+        path{
+            fill: #2179D2;;
+        }
+    }
+}
+.view-more-icon-st{
+    margin-left: 5px;
+}
+.subtitle-color{
+    color: #656D75; 
+}
+@media screen and (max-width: 768px) {
+    .centered {
+        position         : absolute;
+        -webkit-transform: none;
+        transform        : none;
+        text-align       : center;
+    }
+    .centered {
+        position: static;
+    }
+
+    .centered img {
+        text-align: center;
+        width     : 100%;
+    }
+    .split {
+        width      : 100%;
+        position   : static;
+        padding-top: 20px;
+        min-height : auto !important;
+        padding: 150px 50px;
+    }
+    .griant-st{
+        position: relative;
+    }
+    .ann-icone-ord{
+        top: 50px;
+    }
+    .sighn{
+        bottom: 50px;
+    }
+    .icon-main {
+        text-align: center;
+        width: 100%;
+    }
+    .icon-main svg{
+        width: 100%;
+    }
+    .iconBox {
+        padding: 50px 30px;
+    }
+    .icon-content{
+        text-align: center;
+        margin-left: 0;
+        padding: 30px;
+        
+    }
+    .icon-content .view-more-st{
+        padding: 15px 50px;
+    }
+}

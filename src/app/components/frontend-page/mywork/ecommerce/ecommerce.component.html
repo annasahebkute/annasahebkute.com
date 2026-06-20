@@ -1,0 +1,59 @@
+<div class="container">
+   <!-- Card View -->
+  <div class="projects-grid row" *ngIf="currentViewMode === 'card' && filteredEcommerces.length > 0">
+    <div class="project-card col-6" *ngFor="let project of filteredEcommerces">
+      <div class="webTemplateItems">
+        <div class="webTemplate-img" [ngClass]="getGradientClass(project?.title)">
+          <a class="linkList linkHead" [routerLink]="project.link">
+            <img [src]="project.imageUrl" alt="{{ project?.title || 'Project' }}" width="100%">
+          </a>
+        </div>
+        <div class="webTemplate-content wm-b-v wm-g2 ak-max-hight-1">
+          <h3 class="webTemplateTitle">
+            {{ project?.title }} <span class="link-website">{{ project?.subtitle }}</span>
+          </h3>
+          <div class="webSubtitle">{{ project?.overview }}</div>
+          <div class="wm-t5 mb-4">{{ project?.description }}</div>
+          <a class="ak-prime-button" routerlink="/icon" ng-reflect-router-link="/icon" href="#/icon"> View More <span
+              class="view-more-icon-st"><svg fill="none" height="8" viewBox="0 0 9 8" width="9"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M8.35355 4.35355C8.54882 4.15829 8.54882 3.84171 8.35355 3.64645L5.17157 0.464466C4.97631 0.269204 4.65973 0.269204 4.46447 0.464466C4.2692 0.659728 4.2692 0.976311 4.46447 1.17157L7.29289 4L4.46447 6.82843C4.2692 7.02369 4.2692 7.34027 4.46447 7.53553C4.65973 7.7308 4.97631 7.7308 5.17157 7.53553L8.35355 4.35355ZM0 4.5H8V3.5H0V4.5Z"
+                  fill="#FD636B"></path>
+              </svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table View -->
+  <div *ngIf="currentViewMode === 'table' && filteredEcommerces.length > 0" class="projects-table-wrapper">
+    <div *ngFor="let project of filteredEcommerces" class="table-view">
+      <div class="table-image-cell">
+        <div class="table-image" [ngClass]="getGradientClass(project.title)">
+          <a class="table-image-wrapper">
+            <img [src]="project.imageUrl" [alt]="project.title" />
+          </a>
+        </div>
+      </div>
+      <div class="table-title-cell">
+        <div class="table-main-box-content">
+          <div class="webTemplateTitle">{{ project.title }}</div>
+          <span class="category-badge link-website">{{ project.subtitle }}</span>
+          <div class="table-overview">{{ project.overview }}</div>
+          <div class="wm-t5 mb-4">{{ project?.description }}</div>
+          <a class="ak-prime-button" routerlink="/icon" ng-reflect-router-link="/icon" href="#/icon"> View More <span
+              class="view-more-icon-st"><svg fill="none" height="8" viewBox="0 0 9 8" width="9"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M8.35355 4.35355C8.54882 4.15829 8.54882 3.84171 8.35355 3.64645L5.17157 0.464466C4.97631 0.269204 4.65973 0.269204 4.46447 0.464466C4.2692 0.659728 4.2692 0.976311 4.46447 1.17157L7.29289 4L4.46447 6.82843C4.2692 7.02369 4.2692 7.34027 4.46447 7.53553C4.65973 7.7308 4.97631 7.7308 5.17157 7.53553L8.35355 4.35355ZM0 4.5H8V3.5H0V4.5Z"
+                  fill="#FD636B"></path>
+              </svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

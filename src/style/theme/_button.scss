@@ -1,0 +1,30 @@
+
+.ak-prime-button{
+    border: 1px solid #2179D2;
+    padding: 10px 30px;
+    border-radius: 10px;
+    color: #2179D2;
+    margin-top: 1px;
+    display: flex-inline;
+    text-decoration: none;
+    font-size: 14px;
+    gap: 3px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: transparent;
+
+    &:hover{
+        background-color: #2179D2;
+        color: #fff;
+        box-shadow: 1px 21px 41px #2179d23d;
+    }
+    svg{
+        path{
+            fill: #2179D2;;
+        }
+    }
+    &:hover svg path{
+        fill: #fff;
+    }
+}

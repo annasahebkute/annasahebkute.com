@@ -1,0 +1,744 @@
+.product-box-inner {
+    background-position: bottom;
+    background-repeat  : no-repeat;
+    margin-bottom      : 40px;
+    border             : 1px solid #dfe0e0;
+}
+
+.product-img {
+    min-height         : 340px;
+    position           : relative;
+    overflow           : hidden;
+    background-repeat  : no-repeat;
+    background-size    : cover;
+    background-position: top left;
+}
+
+.product-link {
+    padding           : 230px 20px 20px 20px;
+    position          : absolute;
+    width             : 100%;
+    bottom            : -290px;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition   : all .3s ease-in-out;
+    -o-transition     : all .3s ease-in-out;
+    transition        : all .3s ease-in-out;
+}
+.iconBox{
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0px 0px 92px 12px #cccccc52;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Floder.svg?alt=media&token=21853a9e-55b7-468a-8296-bd034e18c6dc);
+    min-height: 300px;
+    background-position: center;
+    background-size: 71px;
+    background-repeat: no-repeat;
+}
+.iconBox:hover:after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 25px;
+    bottom: -25px;
+    left: 0;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Ficon-shado-below.png?alt=media&token=3ba43e11-6f06-4e85-9ee1-b8b4d6435c62);
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: center -6px;
+}
+.iconfooter{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px 15px;
+}
+.socalIcon{
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fshowmoreicon.png?alt=media&token=2a9f1466-8a97-484d-919d-4b4cf43e4e88);
+    display: inline-block;
+    width: 34px;
+    height: 34px;
+    float: right;
+    cursor: pointer;
+}
+.socalIconWhite{
+    background-position: 0px -40px
+}
+.iconName{
+    vertical-align: middle;
+    display: inline-block;
+    width: 86%;
+    padding-top: 8px;
+    color: #AAC2D4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: 27px;
+    white-space: nowrap;
+}
+.iconNameim{
+    margin-left: 5px;
+}
+.detailsPage{
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fveiw-icon-st.png?alt=media&token=a55ee713-50fb-4eb5-b061-c8da1fb6b5c0);
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-repeat: no-repeat;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+}
+.detailsPageWhite{
+    background-position: 0px -29px;
+}
+.iconPopup{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: #2b2f319c;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    display: none;
+}
+.icon-popup-wraper{
+    border-radius: 15px;
+    background-color: #fff;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 890px;
+    box-shadow: 1px 1px 40px 1px #5f686f5e;
+}
+.icon-popup-wraper::before{
+    content: "";
+    display: block;
+    width: 120px;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Ficon-backgraound-bg-popup.png?alt=media&token=059c3257-7244-46ac-949f-f41228e8c9f5);
+    position: absolute;
+    height: 100%;
+    top: 0px;
+    left: 50%;
+    background-position: right;
+    margin-left: -120px;
+}
+.icon-popup-wraper::after{
+    content: "";
+    display: block;
+    width: 100%;
+    clear: both;
+}
+.icon-popup-image, .icon-popup-content{
+    float: left;
+    width: 50%;
+    height: 472px;
+}
+.closeIconSt{
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fclose-icon.png?alt=media&token=b78ab61d-c7b7-4751-89bc-b4da4bc4decc);
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-repeat: no-repeat;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+.icon-popup-title{
+    padding: 50px;
+}
+.icon-popup-image{
+    text-align: center;
+}
+.icon-download-li{
+    display: inline-block;
+    margin-right: 15px;
+    position: relative;
+}
+.icon-download-link{
+    display: inline-block;
+    width: 80px;
+    padding: 5px 15px;
+    background-color: #e1fbea;
+    border: 1px solid #c4f5cd;
+    border-radius: 5px;
+    color: #43d45d !important;
+    font-weight: 500;
+    font-size: 16px;
+    vertical-align: middle;
+    text-align: center;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+.icon-download-link:hover{
+    background-color: #43d45d;
+    border: 1px solid #43d45d;
+    color: #fff !important;
+    box-shadow: 1px 21px 11px -12px #43d45d7a;
+}
+.icon-download-size{
+    display: inline-block;
+    padding: 5px 20px;
+    background-color: #e1fbea;
+    border: 1px solid #c4f5cd;
+    border-radius: 0px 5px 5px 0px;
+    color: #43d45d !important;
+    font-weight: normal;
+    width: 60px;
+    font-size: 16px;
+    height: 36px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+.download36, .download64{
+    width: 100%;
+}
+.icon-download-size-box{
+    display: none;
+    position: absolute;
+    right: 0;
+    width: 61px;
+}
+.icon-png{
+    border-radius: 5px 0px 0px 5px;
+}
+.icon-download-box-btn{
+    display: inline-block;
+    padding: 15px 20px;
+    background-color: #deeffd;
+    border: 1px solid #bedff9;
+    color: #22a9ff!important;
+    font-weight: normal;
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.icon-download-box-btn:hover{
+    background-color: #22a9ff;
+    border: 1px solid #22a9ff;
+    color: #ffffff !important;
+    box-shadow: 1px 21px 11px -12px #2196f37a;
+}
+.icon-popup-title-content{
+    color: #616161;
+    font-size: 24px;
+}
+.icon-popup-subtile, .icon-popup-licence, .icon-popup-iconIndestry{
+    color: #616161;
+    font-size: 15px;
+}
+.icon-content, .icon-popup-licence-content, .icon-content-iconCategary{
+    color:#AAC2D4;
+}
+.icon-popup-content-discription{
+    border-top: 1px solid #cccccc59;
+    padding-top: 9px;
+    border-bottom: 1px solid #cccccc59;
+    padding-bottom: 0px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.icon-socialIcon-img{
+    display: inline-block;
+}
+.icon-socialIcon-link{
+    display: block;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fsocial-icon-with-all.png?alt=media&token=db67161d-c1d8-4da4-8ea8-67ad3a116675);
+    height: 30px;
+    width: 30px;
+    background-position: 0px 0px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.facebook-icon{
+    background-position: 0px 0px;
+}
+.pintrast-icon{
+    background-position: -49px 0px;
+}
+.twitter-icon{
+    background-position: -90px 0px;
+}
+.linked-icon{
+    background-position: -132px 0px;
+}
+.icon-popup-image::after{
+    width: 1px;
+    height: 100%;
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+}
+.icon-popup-image img{
+    vertical-align: middle;
+    display: inline-block;
+    width: 99%;
+}
+.iconIndestry, .iconCategary{
+    display: none;
+}
+.colorWhite{
+    color: #fff;
+}
+.iconImg{
+    background-color: #fff;
+    cursor: pointer;
+}
+.icon-top{
+    padding: 0px 0 30px 0px;
+}
+.product-box{
+    margin-bottom: 50px;
+}
+@media screen and (max-width: 1366px) {}
+
+@media screen and (max-width: 1024px) {}
+
+@media screen and (max-width: 768px) {
+    .icon-popup-wraper{
+        width: 90%;
+    }
+    .icon-popup-image, .icon-popup-content{
+        float: none;
+        width: 100%;
+        height: auto
+    }
+    .icon-popup-wraper::before{
+        display: none;
+    }
+    .icon-popup-image img{
+        width: 70%;
+    }
+    .icon-download-link{
+        width: 54px;
+        font-size: 12px;
+        text-align: center;
+    }
+    .icon-download-size{
+        padding: 3px 14px;
+        width: 50px;
+        font-size: 12px;
+        height: 30px;
+    }
+    .icon-download-li{
+        margin-right: 5px;
+    }
+    .icon-popup-content-discription{
+        display: none;
+    }
+    .icon-popup-title{
+        padding: 30px;
+    }
+    .icon-popup-title-content {
+        font-size: 19px;
+    }
+}
+
+
+// ── Photo card hover overlay (card & table) ─────────────────────
+.photo-trigger {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  overflow: hidden;
+
+  .photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+
+    span {
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+  }
+
+  &:hover .photo-overlay {
+    opacity: 1;
+  }
+}
+
+// Card title below photo
+.photo-card-title {
+  padding: 10px 4px 6px;
+
+  h4 {
+    margin: 4px 0 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.3;
+  }
+}
+
+// Table quick-view + view-more row
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.ak-ghost-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: transparent;
+  color: #555;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+
+  &:hover {
+    border-color: #FD636B;
+    color: #FD636B;
+  }
+}
+
+// ── Popup Overlay ────────────────────────────────────────────────
+.photo-popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+
+  &.active {
+    opacity: 1;
+    pointer-events: all;
+  }
+}
+
+// ── Popup dialog ─────────────────────────────────────────────────
+.photo-popup {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 960px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.35);
+  transform: translateY(20px) scale(0.97);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  .photo-popup-overlay.active & {
+    transform: translateY(0) scale(1);
+  }
+}
+
+// ── Close button ─────────────────────────────────────────────────
+.popup-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #333;
+  transition: background 0.2s, transform 0.2s;
+
+  &:hover {
+    background: #FD636B;
+    color: #fff;
+    transform: rotate(90deg);
+  }
+}
+
+// ── Prev / Next navigation ────────────────────────────────────────
+.popup-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #333;
+  transition: background 0.2s, color 0.2s;
+
+  &:hover {
+    background: #FD636B;
+    color: #fff;
+  }
+
+  &--prev { left: 14px; }
+  &--next { right: 14px; }
+}
+
+// ── Two-column inner layout ───────────────────────────────────────
+.popup-inner {
+  display: flex;
+  height: 100%;
+  max-height: 90vh;
+
+  @media (max-width: 700px) {
+    flex-direction: column;
+    max-height: none;
+    overflow-y: auto;
+  }
+}
+
+// ── Left: image ───────────────────────────────────────────────────
+.popup-image-panel {
+  flex: 0 0 52%;
+  position: relative;
+  background: #f0f0f0;
+  overflow: hidden;
+
+  @media (max-width: 700px) {
+    flex: none;
+    height: 260px;
+  }
+
+  .popup-main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .popup-image-counter {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+  }
+}
+
+// ── Right: details ────────────────────────────────────────────────
+.popup-details-panel {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.popup-details-scroll {
+  overflow-y: auto;
+  padding: 32px 28px 28px;
+  height: 100%;
+
+  @media (max-width: 700px) {
+    padding: 22px 18px 22px;
+  }
+
+  // Scrollbar styling
+  &::-webkit-scrollbar { width: 4px; }
+  &::-webkit-scrollbar-track { background: #f5f5f5; }
+  &::-webkit-scrollbar-thumb { background: #ddd; border-radius: 4px; }
+}
+
+// ── Details header ────────────────────────────────────────────────
+.popup-details-header {
+  margin-bottom: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.popup-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin: 8px 0 4px;
+  line-height: 1.2;
+}
+
+.popup-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+.popup-overview {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+// ── Generic section ───────────────────────────────────────────────
+.popup-section {
+  margin-bottom: 16px;
+}
+
+.popup-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.popup-text {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+// ── Meta grid (category, location, client, date) ──────────────────
+.popup-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.popup-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.popup-meta-icon {
+  display: flex;
+  align-items: center;
+  color: #FD636B;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.popup-meta-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #bbb;
+  margin-bottom: 2px;
+}
+
+.popup-meta-value {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+// ── Camera gear row ───────────────────────────────────────────────
+.popup-gear-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+  }
+}
+
+.popup-gear-item {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #fff8f8;
+  border: 1px solid #fde8e8;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+// ── Actions ───────────────────────────────────────────────────────
+.popup-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+}
+
+.popup-close-text {
+  background: none;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 13px;
+  color: #888;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+
+  &:hover {
+    border-color: #ccc;
+    color: #444;
+  }
+}
+.table-image-icon {
+    width: 470px;
+    height: 415px;
+    padding: 30px;
+    background: linear-gradient(149deg, rgb(226, 232, 255) 0%, rgb(227, 240, 252) 100%);
+    border-radius: 10px 0 0 10px;
+}
+.table-view-icon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-items: stretch;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-top: 20px;
+    gap: 30px;
+}
+.table-content-cell-icon{
+    padding: 30px;
+}

@@ -1,0 +1,361 @@
+<app-header></app-header>
+<div class="header-subbanner"> 
+  <div class="container">
+    <app-breadcrumb></app-breadcrumb>
+  </div>
+  <section class="container mb-3">
+    <div class="banner-content">
+      <div class="header-title text-center">
+        <a class="templateHome_icon">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_1897_7648)">
+          <path d="M71.1321 17.8066H56.5623L52.53 8.97019C52.1678 8.18263 51.3802 7.66284 50.5139 7.66284H29.5019C28.6356 7.66284 27.848 8.16688 27.4857 8.97019L23.4534 17.8066H13.5775V17.019C13.5775 15.7904 12.5852 14.7981 11.3566 14.7981C10.128 14.7981 9.13566 15.7904 9.13566 17.019V17.8066H8.88364C3.98504 17.8066 0 21.7916 0 26.6902V63.4534C0 68.352 3.98504 72.337 8.88364 72.337H71.1164C76.015 72.337 80 68.352 80 63.4534V26.6902C80.0158 21.7916 76.0307 17.8066 71.1321 17.8066ZM30.9352 12.1047H49.0805L51.6795 17.8066H28.3363L30.9352 12.1047ZM71.1321 67.8952H8.88364C6.42646 67.8952 4.44182 65.8948 4.44182 63.4534V26.6902C4.44182 24.233 6.44221 22.2484 8.88364 22.2484H71.1164C73.5735 22.2484 75.5582 24.2488 75.5582 26.6902V63.4534H75.5739C75.5739 65.9105 73.5735 67.8952 71.1321 67.8952Z" fill="#34334B"/>
+          <path d="M17.6887 26.6902H10.6164C9.38783 26.6902 8.39551 27.6825 8.39551 28.9111C8.39551 30.1397 9.38783 31.132 10.6164 31.132H17.6887C18.9173 31.132 19.9096 30.1397 19.9096 28.9111C19.9096 27.6825 18.9173 26.6902 17.6887 26.6902Z" fill="#34334B"/>
+          <path d="M40.008 26.6902C29.8801 26.6902 21.6265 34.928 21.6265 45.0718C21.6265 55.1997 29.8643 63.4533 40.008 63.4533C50.136 63.4533 58.3896 55.2155 58.3896 45.0718C58.3896 34.9438 50.136 26.6902 40.008 26.6902ZM40.008 59.0115C32.3215 59.0115 26.0683 52.7583 26.0683 45.0718C26.0683 37.3852 32.3215 31.132 40.008 31.132C47.6946 31.132 53.9478 37.3852 53.9478 45.0718C53.9478 52.7583 47.6946 59.0115 40.008 59.0115Z" fill="#34334B"/>
+          <path d="M40.008 35.5896C38.7794 35.5896 37.7871 36.5819 37.7871 37.8105C37.7871 39.0391 38.7794 40.0314 40.008 40.0314C42.796 40.0314 45.0484 42.2996 45.0484 45.0718C45.0484 46.3004 46.0407 47.2927 47.2693 47.2927C48.4979 47.2927 49.4902 46.3004 49.4902 45.0718C49.4902 39.8424 45.2374 35.5896 40.008 35.5896Z" fill="#34334B"/>
+          </g>
+          <defs>
+          <clipPath id="clip0_1897_7648">
+          <rect width="80" height="80" fill="white"/>
+          </clipPath>
+          </defs>
+          </svg>
+        </a>
+        <h2>My photography collection</h2>
+        <p class="mb-3 pb-4">Here are the Most Inspiring Photography My Collections</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="container">
+
+  <!-- ── Search & Filter Bar ─────────────────────────────────── -->
+  <div class="filter-bar">
+    <div class="filter-bar-wrapper">
+      <div class="filter-search">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" class="filter-input" placeholder="Search photography..."
+          [(ngModel)]="localSearchTerm" (ngModelChange)="onFilterChange()" />
+        <button *ngIf="localSearchTerm" class="filter-clear-btn" (click)="localSearchTerm = ''; onFilterChange()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="filter-select-wrap" *ngIf="categories.length > 0">
+        <select class="filter-select" [(ngModel)]="selectedCategory" (ngModelChange)="onFilterChange()">
+          <option value="">All Categories</option>
+          <option *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+        </select>
+      </div>
+      <!-- <div class="filter-select-wrap" *ngIf="locations.length > 0">
+        <select class="filter-select" [(ngModel)]="selectedLocation" (ngModelChange)="onFilterChange()">
+          <option value="">All Locations</option>
+          <option *ngFor="let loc of locations" [value]="loc">{{ loc }}</option>
+        </select>
+      </div>
+      <div class="filter-select-wrap" *ngIf="allTags.length > 0">
+        <select class="filter-select" [(ngModel)]="selectedTag" (ngModelChange)="onFilterChange()">
+          <option value="">All Tags</option>
+          <option *ngFor="let tag of allTags" [value]="tag">{{ tag }}</option>
+        </select>
+      </div>
+      <label class="filter-toggle">
+        <input type="checkbox" [(ngModel)]="showFeaturedOnly" (ngModelChange)="onFilterChange()" />
+        <span class="filter-toggle-label">Featured Only</span>
+      </label> -->
+      <button class="filter-reset-btn" *ngIf="hasActiveFilters" (click)="resetFilters()">Reset</button>
+    </div>
+    <div class="view-toggle">
+      <button class="view-btn" [class.active]="currentViewMode === 'card'" (click)="toggleViewMode('card')" title="Card View">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+          <rect x="14" y="14" width="7" height="7" rx="1"/>
+        </svg>
+      </button>
+      <button class="view-btn" [class.active]="currentViewMode === 'table'" (click)="toggleViewMode('table')" title="List View">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="filter-results-count" *ngIf="hasActiveFilters">
+    {{ filteredPhotographys.length }} result{{ filteredPhotographys.length !== 1 ? 's' : '' }} found
+  </div>
+
+  <!-- ── Card View ───────────────────────────────────────────── -->
+  <div class="projects-grid row" *ngIf="currentViewMode === 'card' && filteredPhotographys.length > 0">
+    <div class="project-card col-4" *ngFor="let project of filteredPhotographys">
+      <div class="photographyItems">
+        <div class="photography-img" [ngClass]="getGradientClass(project?.title)">
+          <a class="linkList linkHead photo-trigger" (click)="openPopup(project); $event.preventDefault()">
+            <img [src]="project.imageUrl" alt="{{ project?.title || 'Project' }}" width="100%">
+            <div class="photo-overlay">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                <line x1="11" y1="8" x2="11" y2="14"/>
+                <line x1="8" y1="11" x2="14" y2="11"/>
+              </svg>
+              <!-- <span>View Details</span> -->
+            </div>
+          </a>
+        </div>
+        <!-- <div class="photo-card-title">
+          <span class="featured-badge" *ngIf="project.isFeatured">Featured</span>
+          <h4>{{ project?.title }}</h4>
+          <span class="meta-chip" *ngIf="project.category">{{ project.category }}</span>
+        </div> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Table View ──────────────────────────────────────────── -->
+  <div *ngIf="currentViewMode === 'table' && filteredPhotographys.length > 0" class="projects-table-wrapper">
+    <div *ngFor="let project of filteredPhotographys" class="table-view">
+      <div class="table-image-cell">
+        <div class="table-image" [ngClass]="getGradientClass(project.title)">
+          <a class="table-image-wrapper photo-trigger" (click)="openPopup(project); $event.preventDefault()">
+            <img [src]="project.imageUrl" [alt]="project.title" />
+            <div class="photo-overlay">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                <line x1="11" y1="8" x2="11" y2="14"/>
+                <line x1="8" y1="11" x2="14" y2="11"/>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="table-title-cell">
+        <div class="table-main-box-content">
+          <span class="featured-badge" *ngIf="project.isFeatured">Featured</span>
+          <div class="webTemplateTitle">{{ project.title }}</div>
+          <span class="category-badge link-website">{{ project.subtitle }}</span>
+          <div class="table-overview">{{ project.overview }}</div>
+          <div class="wm-t5 mb-4">{{ project?.description }}</div>
+          <div class="project-meta" *ngIf="project.category || project.location">
+            <span class="meta-chip" *ngIf="project.category">{{ project.category }}</span>
+            <span class="meta-chip meta-chip--location" *ngIf="project.location">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+              {{ project.location }}
+            </span>
+          </div>
+          <div class="project-tags" *ngIf="project.tags && project.tags.length > 0">
+            <span class="tag-chip" *ngFor="let tag of project.tags">{{ tag }}</span>
+          </div>
+          <div class="table-actions">
+            <button class="ak-ghost-button" (click)="openPopup(project)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Quick View
+            </button>
+            <a class="ak-prime-button" [routerLink]="project.link"> View More
+              <span class="view-more-icon-st">
+                <svg fill="none" height="8" viewBox="0 0 9 8" width="9" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8.35355 4.35355C8.54882 4.15829 8.54882 3.84171 8.35355 3.64645L5.17157 0.464466C4.97631 0.269204 4.65973 0.269204 4.46447 0.464466C4.2692 0.659728 4.2692 0.976311 4.46447 1.17157L7.29289 4L4.46447 6.82843C4.2692 7.02369 4.2692 7.34027 4.46447 7.53553C4.65973 7.7308 4.97631 7.7308 5.17157 7.53553L8.35355 4.35355ZM0 4.5H8V3.5H0V4.5Z" fill="#FD636B"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Empty State ─────────────────────────────────────────── -->
+  <div class="empty-state" *ngIf="filteredPhotographys.length === 0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+    <p>No photography found matching your filters.</p>
+    <button class="ak-prime-button" (click)="resetFilters()">Clear Filters</button>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     PHOTO DETAIL POPUP / LIGHTBOX
+     ══════════════════════════════════════════════════════════ -->
+<div class="photo-popup-overlay" [class.active]="isPopupOpen" (click)="onOverlayClick($event)">
+  <div class="photo-popup" *ngIf="selectedPhoto" role="dialog" aria-modal="true" (click)="$event.stopPropagation()">
+
+    <!-- Close -->
+    <button class="popup-close" (click)="closePopup()" aria-label="Close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <!-- Prev / Next -->
+    <button class="popup-nav popup-nav--prev" (click)="navigatePopup(-1)" *ngIf="filteredPhotographys.length > 1" aria-label="Previous">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <button class="popup-nav popup-nav--next" (click)="navigatePopup(1)" *ngIf="filteredPhotographys.length > 1" aria-label="Next">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+
+    <div class="popup-inner">
+
+      <!-- LEFT: image -->
+      <div class="popup-image-panel">
+        <img [src]="selectedPhoto.imageUrl" [alt]="selectedPhoto.title" class="popup-main-image" />
+        <div class="popup-image-counter" *ngIf="filteredPhotographys.length > 1">
+          {{ currentPopupIndex + 1 }}&nbsp;/&nbsp;{{ filteredPhotographys.length }}
+        </div>
+      </div>
+
+      <!-- RIGHT: details -->
+      <div class="popup-details-panel">
+        <div class="popup-details-scroll">
+
+          <!-- Header -->
+          <div class="popup-details-header">
+            <span class="featured-badge" *ngIf="selectedPhoto.isFeatured">★ Featured</span>
+            <h2 class="popup-title">{{ selectedPhoto.title }}</h2>
+            <p class="popup-subtitle" *ngIf="selectedPhoto.subtitle">{{ selectedPhoto.subtitle }}</p>
+          </div>
+
+          <!-- Overview -->
+          <p class="popup-overview" *ngIf="selectedPhoto.overview">{{ selectedPhoto.overview }}</p>
+
+          <!-- Description -->
+          <div class="popup-section" *ngIf="selectedPhoto.description">
+            <label class="popup-label">Description</label>
+            <p class="popup-text">{{ selectedPhoto.description }}</p>
+          </div>
+
+          <!-- Meta grid -->
+          <div class="popup-meta-grid">
+            <div class="popup-meta-item" *ngIf="selectedPhoto.category">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                  <line x1="7" y1="7" x2="7.01" y2="7"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Category</span>
+                <span class="popup-meta-value">{{ selectedPhoto.category }}</span>
+              </div>
+            </div>
+
+            <div class="popup-meta-item" *ngIf="selectedPhoto.location">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Location</span>
+                <span class="popup-meta-value">{{ selectedPhoto.location }}</span>
+              </div>
+            </div>
+
+            <div class="popup-meta-item" *ngIf="selectedPhoto.client">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Client</span>
+                <span class="popup-meta-value">{{ selectedPhoto.client }}</span>
+              </div>
+            </div>
+
+            <div class="popup-meta-item" *ngIf="selectedPhoto.dateTaken">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/>
+                  <line x1="8" y1="2" x2="8" y2="6"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Date Taken</span>
+                <span class="popup-meta-value">{{ selectedPhoto.dateTaken }}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gear row -->
+          <div class="popup-gear-row" *ngIf="selectedPhoto.camera || selectedPhoto.lens">
+            <div class="popup-gear-item" *ngIf="selectedPhoto.camera">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Camera</span>
+                <span class="popup-meta-value">{{ selectedPhoto.camera }}</span>
+              </div>
+            </div>
+            <div class="popup-gear-item" *ngIf="selectedPhoto.lens">
+              <span class="popup-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="4"/>
+                </svg>
+              </span>
+              <div>
+                <span class="popup-meta-label">Lens</span>
+                <span class="popup-meta-value">{{ selectedPhoto.lens }}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags -->
+          <div class="popup-section" *ngIf="selectedPhoto.tags && selectedPhoto.tags.length > 0">
+            <label class="popup-label">Tags</label>
+            <div class="project-tags">
+              <span class="tag-chip" *ngFor="let tag of selectedPhoto.tags">{{ tag }}</span>
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="popup-actions">
+            <a class="ak-prime-button" [routerLink]="selectedPhoto.link" (click)="closePopup()">
+              View Full Project
+              <span class="view-more-icon-st">
+                <svg fill="none" height="8" viewBox="0 0 9 8" width="9" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8.35355 4.35355C8.54882 4.15829 8.54882 3.84171 8.35355 3.64645L5.17157 0.464466C4.97631 0.269204 4.65973 0.269204 4.46447 0.464466C4.2692 0.659728 4.2692 0.976311 4.46447 1.17157L7.29289 4L4.46447 6.82843C4.2692 7.02369 4.2692 7.34027 4.46447 7.53553C4.65973 7.7308 4.97631 7.7308 5.17157 7.53553L8.35355 4.35355ZM0 4.5H8V3.5H0V4.5Z" fill="#FD636B"/>
+                </svg>
+              </span>
+            </a>
+            <button class="popup-close-text" (click)="closePopup()">Close</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

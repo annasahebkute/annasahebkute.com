@@ -1,0 +1,23 @@
+.ak-nav{
+    color: #34334B; 
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    border-radius: 4px;
+}
+.ak-nav.active {
+    font-weight: bold;
+    color: #007BFF; 
+    background-color: #d2e3f6;
+}
+
+.nav-ak{
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 16.66%;
+}
+
+.ak-nav-list{
+    margin: 0px 20px;
+}

@@ -1,0 +1,961 @@
+.blueColor {
+    color      : #007eff;
+    font-weight: bold;
+}
+
+.titlelinkTop {
+    color           : #01881a !important;
+    background-color: #ceeddb;
+    border          : 1px solid #aaeac5;
+    display         : inline-block;
+    padding         : 6px 32px;
+    border-radius   : 6px;
+    margin-bottom   : 15px;
+}
+
+.myskillSk {
+    text-align: center;
+    padding: 40px 40px 120px 40px;
+    min-height: 490px;
+}
+
+.myskillSk img {
+    width: 100%;
+}
+
+.skillboxmyskb img {
+    width: 100%;
+}
+
+.skillbox {
+    background-image   : url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fgraph_skill_bg_optimized.jpg?alt=media&token=9e461666-85ec-489a-a51a-eae1b20480d1);
+    background-position: top center;
+    min-height         : 860px;
+    background-repeat  : no-repeat;
+    background-size    : 100%;
+    position           : relative;
+    margin-top         : 50px;
+    margin-bottom      : -410px;
+    padding-bottom     : 270px;
+    background-color: #0f1d69;
+}
+
+.skillGraphTitle {
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    width           : 280px;
+    margin          : auto;
+    background-color: #F5F6FA;
+    height          : 180px;
+    border-radius   : 0px 0px 150px 150px;
+    text-align      : center;
+    top             : -30px;
+    padding-bottom  : 50px;
+    z-index         : 4;
+}
+
+.skillGraphTitle h2 {
+    font-size  : 60px;
+    font-weight: 900;
+    color      : #0e95cf;
+    margin     : 0;
+    padding    : 0;
+    height     : 60px;
+    text-align : center;
+}
+
+.skillGraphTitle h3 {
+    text-align : center;
+    font-size  : 31px;
+    margin     : 0;
+    padding    : 0;
+    color      : #1f1e1e;
+    margin-left: -10px;
+}
+
+/* second circle */
+.secondCircle {
+    width           : 550px;
+    height          : 275px;
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    margin          : auto;
+    background-color: #2B478B;
+    border-radius   : 0px 0px 300px 300px;
+    z-index         : 3;
+}
+
+.secondCircleIcon {
+    display: inline-block;
+}
+
+.secondCircleIconImg {
+    display          : block;
+    width            : 68px;
+    height           : 68px;
+    transform        : scale(0.7);
+}
+
+.photoshop {
+    background-position: 1px 1px;
+    top                : 15px;
+    position           : absolute;
+    left               : 35px;
+}
+
+.illustration {
+    background-position: -1px -81px;
+    position           : absolute;
+    top                : 120px;
+    left               : 100px;
+}
+
+.prom {
+    background-position: -1px -162px;
+    position           : absolute;
+    top                : 180px;
+    left               : 240px;
+}
+
+.afterefect {
+    background-position: 0px -243px;
+    position           : absolute;
+    top                : 130px;
+    left               : 380px;
+}
+
+.coralDrow {
+    background-position: 1px -324px;
+    position           : absolute;
+    top                : 15px;
+    left               : 450px;
+}
+
+.secondCircleWrapper {
+    position: relative;
+}
+
+/* end second circle */
+
+/* Third circle */
+.thirdCircle {
+    width           : 800px;
+    height          : 400px;
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    margin          : auto;
+    background-color: #3a9fd1;
+    border-radius   : 0px 0px 800px 800px;
+    z-index         : 2;
+    box-shadow      : 1px 11px 22px #2196f352;
+}
+
+.thirdCircleIcon {
+    display: inline-block;
+}
+
+.thirdCircleIconImg {
+    display          : block;
+    width            : 78px;
+    height           : 75px;
+    transform        : scale(0.65);
+
+}
+
+.thirdCircleWrapper {
+    position: relative;
+}
+
+.htmlFive {
+    position           : absolute;
+    left               : 26px;
+    top                : 6px;
+    background-position: -9px -1px;
+}
+
+.htmlCss {
+    position           : absolute;
+    left               : 56px;
+    top                : 110px;
+    background-position: -9px -435px;
+}
+
+.htmlJS {
+    position           : absolute;
+    left               : 136px;
+    top                : 214px;
+    background-position: -9px -85px;
+}
+
+.htmlJquery {
+    position           : absolute;
+    left               : 266px;
+    top                : 291px;
+    background-position: -19px -345px;
+}
+
+.htmlAnguler {
+    position           : absolute;
+    left               : 446px;
+    top                : 291px;
+    background-position: -19px -256px;
+}
+
+.htmlReact {
+    position           : absolute;
+    left               : 576px;
+    top                : 228px;
+    background-position: -17px -530px;
+}
+
+.htmlNode {
+    position           : absolute;
+    left               : 660px;
+    top                : 120px;
+    background-position: -7px -618px;
+    width              : 90px;
+}
+
+.htmlbootstrap {
+    position           : absolute;
+    left               : 686px;
+    top                : 14px;
+    background-position: -7px -171px;
+    width              : 90px;
+}
+
+/* end Third circle */
+
+/* forth circle */
+.ForthCircle {
+    width           : 1040px;
+    height          : 520px;
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    margin          : auto;
+    background-color: #c6e3fb;
+    border-radius   : 0px 0px 800px 800px;
+    z-index         : 1;
+}
+
+.ForthCircleIcon {
+    display: inline-block;
+}
+
+.ForthCircleIconImg {
+    display          : block;
+    width            : 78px;
+    height           : 75px;
+    transform        : scale(0.65);
+}
+
+.ForthCircleWrapper {
+    position: relative;
+}
+
+.sharepointD {
+    position: absolute;
+    left: 21px;
+    top: 20px;
+    background-position: 2px -14px;
+    width: 90px;
+}
+
+.SAPD {
+    position: absolute;
+    left: 33px;
+    top: 160px;
+    background-position: -15px -94px;
+    width: 90px;
+}
+
+.SiebleD {
+    position: absolute;
+    left: 133px;
+    top: 264px;
+    background-position: -15px -154px;
+    width: 90px;
+}
+
+.ionicD {
+    position: absolute;
+    left: 264px;
+    top: 370px;
+    background-position: -15px -654px;
+    width: 90px;
+}
+
+.X-Cart {
+    position: absolute;
+    left: 483px;
+    top: 423px;
+    background-position: -15px -554px;
+    width: 90px;
+}
+
+.DrupalD {
+    position: absolute;
+    left: 673px;
+    top: 384px;
+    background-position: -16px -439px;
+    width: 90px;
+}
+
+.JoomlaD {
+    position: absolute;
+    left: 821px;
+    top: 278px;
+    background-position: -16px -759px;
+    width: 90px;
+}
+
+.laravelD {
+    position: absolute;
+    left: 901px;
+    top: 135px;
+    background-position: -16px -337px;
+    width: 90px;
+}
+
+.wordPressD {
+    position: absolute;
+    left: 940px;
+    top: 11px;
+    background-position: -16px -867px;
+    width: 90px;
+}
+
+.Magento {
+    position           : absolute;
+    left               : 930px;
+    top                : 11px;
+    background-position: -5px -237px;
+    width              : 90px;
+}
+
+.skillGraphWrapper {
+    height: 550px;
+}
+
+.circleFooter {
+    margin-top   : 40px;
+    margin-bottom: 210px;
+}
+
+.circleFooterContent {
+    color     : #8e99b0;
+    font-size : 11px;
+    margin-top: 40px;
+}
+
+.circleFooterTab li {
+    display: inline-block;
+    width  : 19%;
+}
+
+.circleFooterTabBox {
+    display    : flex;
+    align-items: center
+}
+
+.circleFooterTabBoxIcon {
+    width           : 50px;
+    // background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fabout_graph_tab.png?alt=media&token=23fcb32c-563b-4aa1-b64b-66f542e34b7a);
+    height: 34px;
+}
+
+.circleFooterTabBoxContent h3 {
+    color    : #8d97ab;
+    font-size: 12px;
+
+    padding  : 0;
+    margin   : 0;
+}
+
+.circleFooterTabBoxContent h2 {
+    color         : #fff;
+    font-size     : 16px;
+    text-transform: uppercase;
+    padding       : 0;
+    margin        : 0;
+}
+
+.Custom_Website_design {
+    background-position: 0px -57px;
+}
+
+.Mobile_Apps_Design {
+    background-position: 0px -118px;
+}
+
+.E-commerce_website_design {
+    background-position: 0px -178px;
+}
+
+.mockup_design {
+    background-position: -2px -240px;
+}
+.header-title-minWidth{
+    margin-top: 120px !important;
+}
+.sign-about{
+    padding-top: 0px;
+    margin-top: -16px;
+}
+.graph-skillexpo-content{
+    display: flex;
+    width: 620px;
+    margin: auto;
+    background: rgba(176, 226, 116, 0.02);
+    background: linear-gradient(161deg,rgba(176, 226, 116, 0.2) 0%, rgba(43, 184, 136, 0.27) 100%);
+    padding: 30px;
+    border-radius: 100px;
+    position: absolute;
+    top: -36px;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    float: none;
+    box-shadow: 4px 5px 10px #00000011;
+}
+.yearsjob{
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    color: #34334B;
+}
+.experience{
+    display: flex;
+    align-items: center;
+    padding-right: 50px;
+    border-right: 2px solid rgb(153 152 174 / 25%);
+}
+.expr-content{
+    color: #A9B3BC;
+    font-size: 16px;
+}
+.project-count{
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    color: #34334B;
+}
+.project-stetus{
+    color: #A9B3BC;
+    font-size: 16px;
+}
+.projects-wrapper{
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+.graph-skill{
+    position: relative;
+}
+.experience-content{
+    margin-left: 30px;
+}
+.project-content{
+    margin-left: 30px;
+}
+.skill-key{
+    padding-top: 15px;
+}
+.skill-key svg{
+    width: 100%;
+}
+.skill-rank svg{
+    width: 100%;
+}
+.myEducation-title{
+    font-size: 34px;
+    color: #34334B;
+    text-align: center;
+    padding: 40px;
+}
+.myEducation-svg svg, .abotme-svg svg{
+    width: 100%;
+}
+.view-more-st{
+    border: 1px solid #ffffff;
+    padding: 18px 70px;
+    border-radius: 40px;
+    color: #ffffff !important;
+    margin-top: 1px;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+.view-more-st:hover{
+    background-color: #2179D2;
+    color: #fff !important;
+    box-shadow: 1px 21px 41px #2179d23d;
+}
+.contact-me-wrapper{
+    text-align: center;
+    margin-bottom: 110px;
+}
+.contact-me-info{
+    background-color: #fff;
+    padding: 70px;
+    margin: 70px 0;
+    border-radius: 10px;
+}
+.contact-me-info a{
+    font-size: 30px;
+    color: #8E99B0;
+    font-weight: 300;
+    display: block;
+    text-decoration: none;
+}
+.aboutme-wrapper{
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 60px;
+}
+.content-aboutme{
+    color: #34334B;
+    line-height: 23px;
+}
+.graph-svg-sky svg{
+    width: 100%;
+}
+.graph-skill{
+    height: 630px;
+    background: rgba(176, 226, 116, 0.02);
+    background: linear-gradient(161deg,rgba(176, 226, 116, 0.2) 0%, rgba(43, 184, 136, 0.27) 100%);
+    border-radius: 20px;
+}
+.top-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    width: 340px;
+    margin: auto;
+    padding: 80px 0;
+}
+.top-stats-left{
+    text-align: right;
+}
+.top-stats-right{
+    text-align: left;
+}
+.seprated{
+    width: 1px;
+    height: 20px;
+    background-color: #A9B3BC;
+    margin: auto;
+    height: 60px;
+}
+  .top-stats .title {
+    display: block;
+    font-size: 20px;
+    color: #34334B;
+    font-weight: 500;
+}
+
+.top-stats .subtitle {
+    display: block;
+    font-size: 16px;
+    color: #79848F;
+    font-weight: normal;
+}
+
+.chart-wrapper {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+.graph-skill-svg{
+    text-align: center;
+}
+h2 {
+    margin-bottom: -1px;
+  color: #2c2c3a;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.sub-title{
+    color: #A9B3BC;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 20px;
+    justify-content: center;
+}
+.skill-icon{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.skill-item img {
+  width: 36px;
+  height: 36px;
+  margin-right: 15px;
+}
+
+.skill-content {
+  flex: 1;
+}
+
+.skill-title {
+    font-size: 14px;
+    margin-bottom: 2px;
+    color: #2c2c3a;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #e2e5ea;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #5ec28b;
+  border-radius: 20px;
+}
+
+/* Bottom tags */
+.tags {
+  margin-top: 30px;
+//   border-top: 1px solid #eee;
+  padding-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag {
+  background: #e9edf2;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #555;
+}
+.myui_skills{
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+.title-myskill{
+    font-size: 20px;
+    font-weight: 500;
+}
+.integration_skills-wrapper{
+    height: 973px;
+}
+  .contact-section {
+    background: linear-gradient(135deg, #3a7ca5 0%, #2d6e8f 30%, #1a7a6e 70%, #1a8a7a 100%);
+    min-height: 420px;
+    border-radius: var(--border-radius-lg);
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fprofile_bg.png?alt=media&token=513f562b-c482-4dac-b767-3210c2b5b61c);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    padding: 80px;
+    overflow: hidden;
+    margin: 100px 0;
+}
+  .bg-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.08;
+    background-image: 
+      repeating-linear-gradient(45deg, transparent, transparent 18px, rgba(255,255,255,0.6) 18px, rgba(255,255,255,0.6) 20px),
+      repeating-linear-gradient(-45deg, transparent, transparent 18px, rgba(255,255,255,0.6) 18px, rgba(255,255,255,0.6) 20px);
+    pointer-events: none;
+  }
+  .profile-card {
+    background: rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 1.5rem 1.25rem;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255,255,255,0.2);
+    position: relative;
+    z-index: 1;
+    background-image: url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Fuserprofile-card.png?alt=media&token=9d29a8f5-d852-4a96-a046-9ad5e01cbdfa);
+background-size: 110%;
+    background-position: center;
+    height: 490px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+        width: 410px;
+  }
+  .profile-name {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 1rem;
+    letter-spacing: 0.3px;
+  }
+  .avatar-wrap {
+    width: 180px;
+    height: 200px;
+    margin: 0 auto 1rem;
+    border-radius: 14px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .avatar-initials {
+    font-size: 64px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: -2px;
+  }
+  .profile-footer {
+    background: rgb(130 127 172 / 34%);
+    border-radius: 50px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+        height: 50px;
+    margin-top: 0.5rem;
+  }
+  .profile-footer-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 60%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 500;
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .profile-footer-info p { margin: 0; color: #fff; }
+  .footer-name { font-size: 13px; font-weight: 500; }
+  .footer-role { font-size: 11px; opacity: 0.75; }
+  .footer-btn {
+    font-size: 12px;
+    color: #fff;
+    opacity: 0.85;
+    white-space: nowrap;
+  }
+  .dot-grid {
+    position: absolute;
+    bottom: 0;
+    right: -10px;
+    display: grid;
+    grid-template-columns: repeat(5, 10px);
+    gap: 6px;
+    opacity: 0.3;
+  }
+  .dot-grid span {
+    width: 10px; height: 10px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 2px;
+    display: block;
+  }
+  .contact-info { 
+     position: relative;
+    z-index: 1;
+    padding-left: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 390px;
+   }
+  .contact-heading {
+    font-size: 42px;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+  }
+  .contact-detail {
+    color: rgba(255,255,255,0.9);
+    font-size: 16px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .contact-detail a { color: inherit; text-decoration: none; }
+  .contact-detail a:hover { text-decoration: underline; }
+  .btn-cv {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: 1.5px solid rgba(255,255,255,0.7);
+    color: #fff;
+    border-radius: 50px;
+    padding: 0.65rem 1.75rem;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .btn-cv:hover { background: rgba(255,255,255,0.12); color: #fff; }
+  .profile-footer-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-btn-uicontact{
+    color: #fff;
+  }
+@media screen and (max-width: 768px) {
+    .expr-content, .project-stetus{
+        font-size: 13px;
+    }
+    .projects-wrapper{
+        padding-left: 0;
+    }
+    .yearsjob, .project-count{
+        font-size: 13px;
+    }
+    .graph-skillexpo-content svg{
+        display: none;
+    }
+    .graph-skillexpo-content{
+        width: 100%;
+        padding: 25px;
+    }
+    .skill-rank svg{
+        width: 100%;
+        height: auto;
+        margin-bottom: 30px;
+    }
+    .graph-svg-sky svg{
+        width: 100%;
+        height: auto;
+        margin-top: 40px;
+    }
+
+    .yearsjob{
+        font-weight: bold;
+        font-size: 13px;
+        display: block;
+        color: #34334B;
+    }
+    .skillGraphWrapper {
+        display: none;
+    }
+    .skillGraph{
+        background-image: none;
+        background-size: 100%;
+        background-position: 0px -1px;
+        background-repeat: no-repeat;
+        padding-top: 20px;
+        margin-top: 0;
+    }
+    .skillbox {
+        background-image   : url(https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2FGraph_skill_bg_mobile.jpg?alt=media&token=68d3e44e-db26-49b8-a691-0f4571cd148f);
+        background-position: top center;
+        min-height: 860px;
+        background-repeat: no-repeat;
+       background-position: 0px 41px;
+        position: relative;
+        margin-top: 0;
+        margin-bottom: -290px;
+        background-position: 0px 0px;
+    }
+    .circleFooterTab {
+        width: 100%;
+    }
+    .header-title {
+        margin-top: 140px;
+    }
+    .header-title h2 {
+        font-size: 27px;
+    }
+    .myskillSk{
+        padding: 0;
+    }
+    .circleFooterTab li {
+        display: inline-block;
+        width  : 100%;
+        margin-bottom: 40px;
+    }
+    .circleFooter {
+        margin-bottom: 90px;
+    }
+    .circleFooterTabBox {
+        display: block;
+        align-items: center;
+    }
+    .circleFooterTabBoxIcon{
+        margin: auto;
+        height: auto;
+        margin-bottom: 15px;
+    }
+    .circleFooterTabBoxContent{
+        text-align: center;
+    }
+    .myskillSk{
+        min-height: auto;
+        margin-bottom: 30px;
+    }
+    .Myselfbox{
+        margin-bottom: 40px
+    }
+    .header-title-minWidth{
+        margin-top: 120px !important;
+    }
+    .header-title {
+        margin: 60px 20px;
+    }
+    .myEducation-svg svg, .abotme-svg svg {
+        width: 100%;
+        height: auto;
+    }
+    .aboutme-wrapper{
+        padding: 40px;
+        background-color: #fff;
+        border-radius: 10px;
+        margin-bottom: 60px;
+        margin-top: 60px;
+    }
+    .abotme-svg{
+        margin-bottom: 60px;
+    }
+    .contact-me-info a{
+        font-size: 20px;
+    }
+    .contact-me-info{
+        padding: 30px;
+        margin: 30px 0;
+    }
+    .myEducation-title{
+        font-size: 20px;
+        padding: 20px;
+    }
+    .contact-me-wrapper h2{
+        font-size: 20px;
+    }
+}
+
+/* end Third circle */

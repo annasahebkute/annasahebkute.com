@@ -1,0 +1,75 @@
+<!-- header.component.html -->
+<header class="ak-header_wrapper" [class.scrolled]="isScrolled">
+  <div class="container-lg ak-header_wrapper-inner p-3">
+    <div class="ak_logo">
+      <img
+        src="https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Flogo-anna.svg?alt=media&token=440f5da2-8f08-4bb1-91e5-cba039ddf6cc"
+        alt="AK Logo"
+        width="50px"
+      />
+    </div>
+
+    <div class="ak_menu">
+      <div class="ak-menu_wrapper">
+        <ul class="ak-menu_list">
+          <li class="ak-menu_item">
+            <a routerLink="/" 
+               routerLinkActive="active" 
+               [routerLinkActiveOptions]="{ exact: true }"
+               class="ak-menu_link">Home</a>
+          </li>
+          <li class="ak-menu_item">
+            <a routerLink="/mywork" 
+               routerLinkActive="active" 
+               [routerLinkActiveOptions]="{ exact: true }"
+               class="ak-menu_link">My Work</a>
+          </li>
+          <li class="ak-menu_item">
+            <a routerLink="/about" 
+               routerLinkActive="active" 
+               [routerLinkActiveOptions]="{ exact: true }"
+               class="ak-menu_link">About Me</a>
+          </li>
+
+          <!-- Dropdown Trigger Button -->
+          <li class="ak-menu_item dropdown">
+            <a class="ak-menu_link" (click)="toggleCreativeMenu($event)">
+              <span class="icon-ak_menu ak-icon_lg"></span>
+            </a>
+
+            <!-- Dropdown Menu -->
+            <ul class="ak-dropdown_menu ak-dropdown_menu-wrapper" [class.show]="isCreativeMenuOpen">
+              <li class="ak-menu_item">
+                <a routerLink="/photography"
+                   routerLinkActive="active"
+                   [routerLinkActiveOptions]="{ exact: true }"
+                   class="ak-menu_link"
+                   (click)="isCreativeMenuOpen = false">
+                  Photography
+                </a>
+              </li>
+              <li class="ak-menu_item">
+                <a routerLink="/paintings"
+                   routerLinkActive="active"
+                   [routerLinkActiveOptions]="{ exact: true }"
+                   class="ak-menu_link"
+                   (click)="isCreativeMenuOpen = false">
+                  Paintings
+                </a>
+              </li>
+              <li class="ak-menu_item">
+                <a routerLink="/icons"
+                   routerLinkActive="active"
+                   [routerLinkActiveOptions]="{ exact: true }"
+                   class="ak-menu_link"
+                   (click)="isCreativeMenuOpen = false">
+                  Icons
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>

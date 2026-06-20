@@ -1,0 +1,109 @@
+<!-- src/app/components/admin/admin-paintings/admin-paintings.component.html -->
+<app-admin-header></app-admin-header>
+<div class="container-fluid margintop-st">
+    <div class="row">
+        <div class="col-md-2 d-md-block bg-light sidebar"> 
+            <app-admin-nav> </app-admin-nav>
+        </div>
+        <div class="col-md-10" *ngIf="!isLoading; else loadingTemplate">
+          <div *ngIf="currentUser; else loginPrompt">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h2 class="wm-t1">Admin Panel - Application Paintings</h2>
+            </div>
+
+            <!-- Add/Edit Form -->
+            <div class="card mb-5 shadow-sm">
+              <div class="card-header ak-card-header">
+                <div class="wm-t3">{{ editingId ? 'Edit Painting' : 'Add New Painting' }}</div>
+              </div>
+              <div class="card-body">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input class="form-control" [(ngModel)]="form.title" name="title"
+                      placeholder="Title (e.g. Worxmate)" required>
+                  </div>
+                  <div class="col-md-2">
+                    <input type="number" class="form-control" [(ngModel)]="form.order" name="order"
+                      placeholder="Order" min="0" [value]="form.order ?? 0">
+                    <small class="text-muted">Lower = appears first</small>
+                  </div>
+
+                  <div class="col-12">
+                    <input class="form-control" [(ngModel)]="form.link" name="link"
+                      placeholder="Router Link (e.g. /worxmeet)" required>
+                  </div>
+
+                  <div class="col-12">
+                    <textarea class="form-control" [(ngModel)]="form.description" name="description"
+                      placeholder="Full Description (your role, tech used, etc.)" rows="6"></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <input type="file" class="form-control" (change)="onImageSelected($event)"
+                      accept="image/*" [required]="!editingId">
+                    <small class="text-muted">
+                      {{ editingId ? 'Optional – leave blank to keep current image' : 'Required for new painting' }}
+                    </small>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="button" class="btn btn-success me-2" (click)="save()">
+                      {{ editingId ? 'Update' : 'Add' }} Painting
+                    </button>
+                    <button type="button" class="btn btn-secondary" (click)="resetForm()" *ngIf="editingId">
+                      Cancel
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paintings List with Drag & Drop -->
+            <h4>Existing Paintings ({{ paintings.length }}) — Drag cards to reorder</h4>
+            <div class="alert alert-info small mb-3">
+              Tip: You can also manually set the "Order" number in the form above.
+            </div>
+
+            <cdk-drop-list (dropped)="drop($event)" class="row">
+              <div class="col-md-4 mb-4" *ngFor="let painting of paintings" cdkDrag>
+                <div class="card h-100 shadow-sm position-relative cursor-move">
+                  <div cdkDragHandle class="drag-handle text-center py-2 bg-light border-bottom">
+                    <i class="fas fa-grip-vertical text-muted me-2"></i>
+                    <small>Drag to reorder (Order: {{ painting.order }})</small>
+                  </div>
+                  <img [src]="painting.imageUrl" class="card-img-top" alt="{{ painting.title }}"
+                    style="height: 200px; object-fit: cover;">
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">{{ painting.title }}</h5>
+                    <div class="mt-auto">
+                      <button class="btn btn-warning btn-sm me-2" (click)="edit(painting)">Edit</button>
+                      <button class="btn btn-danger btn-sm" (click)="delete(painting.id!)">Delete</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </cdk-drop-list>
+
+            <div class="alert alert-info text-center mt-4" *ngIf="paintings.length === 0">
+              No paintings yet. Add your first one above!
+            </div>
+          </div>
+        </div>
+      </div>
+</div>
+
+
+<!-- Templates -->
+<ng-template #loadingTemplate>
+  <div class="text-center py-5">
+    <div class="spinner-border text-primary" role="status"></div>
+    <p class="mt-3">Loading admin panel...</p>
+  </div>
+</ng-template>
+
+<ng-template #loginPrompt>
+  <div class="alert alert-warning text-center py-5">
+    <h4>Please sign in as admin to manage paintings.</h4>
+    <a routerLink="/sign-in" class="btn btn-primary mt-3">Go to Sign In</a>
+  </div>
+</ng-template>

@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+body {
+  font-family: 'Roboto', sans-serif;
+}
+//theme
+@import "./style/theme/color";
+@import "./style/theme/icon";
+@import "./style/theme/icon_size";
+@import "./style/theme/text";
+@import "./style/theme/button";
+
+//pages
+@import "./style/pages/home";
+@import "./style/pages/mywork"; 
+@import "./style/pages/photography";
+@import "./style/pages/dashboard";
+
+//widgets
+@import "./style/widgets/top_menu";
+
+// src/styles.scss
+@import "~bootstrap/dist/css/bootstrap.min.css";

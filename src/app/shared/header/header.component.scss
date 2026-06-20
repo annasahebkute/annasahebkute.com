@@ -1,0 +1,90 @@
+
+.ak-header_wrapper{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 10;
+    margin: auto;
+    transition: all 0.3s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.0);
+}
+.ak-header_wrapper.scrolled {
+  background-color: rgba(255, 255, 255, 0.8);     /* White with 80% opacity */
+  backdrop-filter: blur(8px);                /* Beautiful glass blur */
+  -webkit-backdrop-filter: blur(12px);            /* Safari support */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);     /* Soft shadow */
+  border-bottom: 1px solid #ffffffe3;
+}
+.ak-header_wrapper-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ak-menu_link.active{
+    background-color: #2179D2;
+    color: #fff;
+}
+
+.ak-dropdown_menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+//   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 10px 0;
+  min-width: 180px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .ak-menu_item {
+    padding: 0;
+  }
+
+  .ak-menu_link {
+    padding: 10px 20px;
+    display: block;
+    white-space: nowrap;
+  }
+
+  .ak-menu_link:hover {
+    background: #2179D2;
+  }
+}
+
+/* Optional: Make dropdown trigger look active when open */
+.dropdown .ak-menu_link {
+  position: relative;
+}
+
+// .dropdown .ak-menu_link::after {
+//   content: '▼';
+//   font-size: 10px;
+//   margin-left: 5px;
+//   opacity: 0.6;
+// }
+.ak-dropdown_menu-wrapper{
+    position: fixed;
+    top: 77px;
+    margin: auto;
+    width: 100%;
+    right: 0;
+    left: 0;
+    background-color: rgb(231 235 241 / 81%);
+    padding-top: 60px;
+    padding-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #fff;
+    height: 277px;
+    border-radius: 0;
+}

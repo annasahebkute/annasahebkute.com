@@ -1,0 +1,18 @@
+<!-- src/app/shared/components/breadcrumb/breadcrumb.component.html -->
+
+<nav aria-label="breadcrumb" *ngIf="breadcrumbs.length > 0">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item">
+      <a routerLink="/home">Home</a>
+    </li>
+    <li 
+      class="breadcrumb-item" 
+      *ngFor="let crumb of breadcrumbs; let last = last" 
+      [ngClass]="{ 'active': last }"
+      [attr.aria-current]="last ? 'page' : null">
+      
+      <a *ngIf="!last" [routerLink]="crumb.url">{{ crumb.label }}</a>
+      <span *ngIf="last">{{ crumb.label }}</span>
+    </li>
+  </ol>
+</nav>

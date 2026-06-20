@@ -1,0 +1,11 @@
+$primary-color: #34334B;
+$secondary-color: #A9B3BC;
+.darktitle_color{
+    color: #000;
+}
+.title_color{
+    color: $primary-color;
+}
+.subTitle_color{
+    color: $secondary-color;
+}

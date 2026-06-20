@@ -1,0 +1,31 @@
+// src/app/shared/components/breadcrumb/breadcrumb.component.scss
+
+.breadcrumb {
+  background-color: transparent;
+  padding: 1rem 0;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.breadcrumb-item {
+    font-size: 12px;
+  &.active {
+    color: #6c757d;
+  }
+
+  a {
+    color: #007bff;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+    font-size: 12px;
+  }
+}
+
+// Optional: Add separator icon
+.breadcrumb-item + .breadcrumb-item::before {
+  content: "›";
+  padding: 0 0.5rem;
+  color: #6c757d;
+}

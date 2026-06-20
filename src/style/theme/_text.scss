@@ -1,0 +1,48 @@
+body{
+    font-size: 14px;
+}
+
+$wm-title: #34334B;
+$wm-sub: #AAC2D4;
+
+.wm-t1{
+    color: $wm-title;
+    font-size: 20px;
+    font-weight: 500;
+}
+.wm-t2{
+    color: $wm-title;
+    font-size: 18px;
+    font-weight: 500;
+}
+.wm-t3{
+    color: $wm-title;
+    font-size: 16px;
+    font-weight: 500;
+}
+.wm-t4{
+    color: $wm-title;
+    font-size: 14px;
+    font-weight: 500;
+}
+.wm-t5{
+    color: $wm-title;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.wm-subt1{
+    color:  $wm-sub;
+    font-size: 14px;
+    font-weight: 400;
+}
+.wm-subt2{
+    color:  $wm-sub;
+    font-size: 13px;
+    font-weight: 400;
+}
+.wm-subt3{
+    color:  $wm-sub;
+    font-size: 12px;
+    font-weight: 400;
+}

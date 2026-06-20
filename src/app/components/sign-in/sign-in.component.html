@@ -1,0 +1,62 @@
+<div class="displayTable">
+  <div class="displayTableCell">
+    <div class="authBlock">
+      <div class="ak_logo">
+      <img
+        src="https://firebasestorage.googleapis.com/v0/b/annasahebkute-978c4.appspot.com/o/other_images%2Flogo-anna.svg?alt=media&token=440f5da2-8f08-4bb1-91e5-cba039ddf6cc"
+        alt="AK Logo"
+        width="90px"
+      />
+    </div>
+      <h3 class="sing-title wm-t1 ">Sign In</h3>
+
+      <div class="formGroup">
+        <input
+          type="email"
+          class="formControl"
+          placeholder="Email Address"
+          #userEmail
+          required
+        />
+      </div>
+
+      <div class="formGroup">
+        <input
+          type="password"
+          class="formControl"
+          placeholder="Password"
+          #userPassword
+          required
+        />
+      </div>
+
+      <!-- Login Button -->
+      <div class="formGroup">
+        <button
+          type="button"
+          class="btn btnPrimary"
+          (click)="signIn(userEmail.value, userPassword.value)"
+        >
+          Log In
+        </button>
+      </div>
+
+      <div class="formGroup">
+        <span class="or"><span class="orInner">Or</span></span>
+      </div>
+
+      <!-- Forgot Password -->
+      <div class="forgotPassword">
+        <a routerLink="/forgot-password">Forgot Password?</a>
+      </div>
+
+      <!-- Sign Up Link -->
+      <div class="redirectToLogin mt-3">
+        <span>
+          Don't have an account?
+          <a class="redirect" routerLink="/register-user">Sign Up</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,173 @@
+<!-- src/app/components/admin/admin-photographys/admin-photographys.component.html -->
+<app-admin-header></app-admin-header>
+
+<div class="container-fluid margintop-st">
+    <div class="row">
+        <div class="col-md-2 d-md-block bg-light sidebar"> 
+            <app-admin-nav></app-admin-nav>
+        </div>
+        <div class="col-md-10 ml-sm-auto col-lg-10" *ngIf="!isLoading; else loadingTemplate">
+            <div class="p-4" *ngIf="currentUser; else loginPrompt">
+                
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="wm-t1">Admin Panel - Application Photography</h2>
+                    <button class="btn btn-success" (click)="openAddModal()">
+                        <i class="fas fa-plus"></i> Add New Photography
+                    </button>
+                </div>
+
+                <!-- Photographys List with Drag & Drop -->
+                <h4 class="wm-t1">Existing Photographys ({{ photographys.length }}) — Drag cards to reorder</h4>
+                <div class="alert alert-info small mb-3">
+                    Tip: You can also manually set the "Order" number in the form.
+                </div>
+
+                <cdk-drop-list (dropped)="drop($event)" class="row">
+                    <div class="col-md-4 mb-4" *ngFor="let photography of photographys" cdkDrag>
+                        <div class="card h-100 shadow-sm position-relative cursor-move">
+                            <div cdkDragHandle class="drag-handle text-center py-2 bg-light border-bottom">
+                                <i class="fas fa-grip-vertical text-muted me-2"></i>
+                                <small>Drag to reorder (Order: {{ photography.order }})</small>
+                            </div>
+                            <img [src]="photography.imageUrl" class="card-img-top" alt="{{ photography.title }}"
+                                style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">{{ photography.title }}</h5>
+                                <p class="text-muted small">{{ photography.subtitle }}</p>
+                                <div class="mt-auto">
+                                    <button class="btn btn-warning btn-sm me-2"
+                                        (click)="edit(photography)">Edit</button>
+                                    <button class="btn btn-danger btn-sm"
+                                        (click)="delete(photography.id!)">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </cdk-drop-list>
+
+                <div class="alert alert-info text-center mt-4" *ngIf="photographys.length === 0">
+                    No photographys yet. Add your first one above!
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ====================== ADD / EDIT MODAL ====================== -->
+<div class="modal fade" id="photographyModal" tabindex="-1" aria-labelledby="photographyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header ak-card-header">
+        <h5 class="modal-title" id="photographyModalLabel">{{ editingId ? 'Edit Photography' : 'Add New Photography' }}</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Title <span class="text-danger">*</span></label>
+            <input class="form-control" [(ngModel)]="form.title" name="title" placeholder="Title (e.g. Worxmate)" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Subtitle</label>
+            <input class="form-control" [(ngModel)]="form.subtitle" name="subtitle" placeholder="e.g. (worxmate.ai)">
+          </div>
+          <div class="col-md-2">
+            <label class="form-label">Order</label>
+            <input type="number" class="form-control" [(ngModel)]="form.order" name="order" min="0">
+            <small class="text-muted">Lower = appears first</small>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Router Link <span class="text-danger">*</span></label>
+            <input class="form-control" [(ngModel)]="form.link" name="link" placeholder="e.g. /photography-detail" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Category</label>
+            <select class="form-control" [(ngModel)]="form.category" name="category">
+              <option value="">— Select Category —</option>
+              <option *ngFor="let cat of categoryOptions" [value]="cat">{{ cat }}</option>
+            </select>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Tags</label>
+            <input class="form-control" [(ngModel)]="form.tags" name="tags"
+              placeholder="studio, outdoor, portrait, 2025">
+            <small class="text-muted">Comma separated</small>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Date Taken</label>
+            <input class="form-control" [(ngModel)]="form.dateTaken" name="dateTaken" type="date">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Location</label>
+            <input class="form-control" [(ngModel)]="form.location" name="location" placeholder="City / Studio">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Client</label>
+            <input class="form-control" [(ngModel)]="form.client" name="client" placeholder="Client Name">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Camera</label>
+            <input class="form-control" [(ngModel)]="form.camera" name="camera" placeholder="e.g. Canon EOS R5">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Lens</label>
+            <input class="form-control" [(ngModel)]="form.lens" name="lens" placeholder="e.g. 50mm f/1.2">
+          </div>
+
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" [(ngModel)]="form.isFeatured" name="isFeatured" id="isFeatured">
+              <label class="form-check-label" for="isFeatured">
+                Feature this photography on homepage / carousel
+              </label>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Short Overview</label>
+            <textarea class="form-control" [(ngModel)]="form.overview" name="overview" rows="2"></textarea>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Full Description</label>
+            <textarea class="form-control" [(ngModel)]="form.description" name="description" rows="5"></textarea>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Image</label>
+            <input type="file" class="form-control" (change)="onImageSelected($event)" accept="image/*" [required]="!editingId">
+            <small class="text-muted">
+              {{ editingId ? 'Leave empty to keep current image' : 'Required for new photography' }}
+            </small>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-success" (click)="save()">
+          {{ editingId ? 'Update Photography' : 'Add Photography' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Templates -->
+<ng-template #loadingTemplate>
+    <div class="text-center py-5">
+        <div class="spinner-border text-primary" role="status"></div>
+        <p class="mt-3">Loading admin panel...</p>
+    </div>
+</ng-template>
+
+<ng-template #loginPrompt>
+    <div class="alert alert-warning text-center py-5">
+        <h4>Please sign in as admin to manage photographys.</h4>
+        <a routerLink="/sign-in" class="btn btn-primary mt-3">Go to Sign In</a>
+    </div>
+</ng-template>
