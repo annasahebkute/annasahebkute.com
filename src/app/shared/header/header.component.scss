@@ -88,3 +88,15 @@
     height: 277px;
     border-radius: 0;
 }
+/* Mobile */
+@media (max-width: 480px) {
+  .ak-menu_list{
+    .ak-menu_item {
+      display: none;
+    }  
+    .ak-menu_item.dropdown{
+      display: block;
+    }
+  }
+
+}

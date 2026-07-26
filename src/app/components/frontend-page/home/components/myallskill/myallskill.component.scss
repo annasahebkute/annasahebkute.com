@@ -1,3 +1,23 @@
-.allSkillAll{
+.allSkillAll {
     text-align: center;
+}
+
+.allSkillDestop {
+    display: block;
+    margin: auto;
+}
+
+.allSkillMobile {
+    display: none;
+}
+
+@media screen and (max-width: 520px) {
+    .allSkillDestop {
+        display: none;
+    }
+
+    .allSkillMobile {
+        display: block;
+        width: 100%;
+    }
 }

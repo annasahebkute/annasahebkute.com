@@ -11,3 +11,12 @@
 .customfont-size{
     font-size: 14px;
 }
+
+
+@media screen and (max-width: 768px) {
+    .ak_footer_bg {
+        background-position: 30% center;
+        background-repeat: no-repeat;
+        background-size: 310%;
+    }
+}
