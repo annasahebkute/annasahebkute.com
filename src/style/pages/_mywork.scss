@@ -119,14 +119,7 @@
 .webTemplate-content{
     padding: 40px;
 }
-@media screen and (max-width: 768px) {
-    .webTemplate-content svg{
-        width: auto;
-    }
-    .webTemplate-img{
-        min-height: 80px;
-    }
-}
+
 .exunix-gradient{
     background: #7F00FF;  /* fallback for old browsers */
 background: -webkit-linear-gradient(to left, #B0A8F0, #7BD4F4);  /* Chrome 10-25, Safari 5.1-6 */
@@ -203,4 +196,13 @@ background: linear-gradient(to left, #B0A8F0, #7BD4F4); /* W3C, IE 10+/ Edge, Fi
     font-size: 16px;
     margin: 10px 0;
     font-weight: 500;
+}
+@media screen and (max-width: 768px) {
+    .webTemplate-content svg{
+        width: auto;
+    }
+    .webTemplate-img{
+        min-height: 80px;
+        height: auto;
+    }
 }

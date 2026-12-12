@@ -34,7 +34,6 @@
   gap: 20px;
   margin-top: 20px;
   justify-content: space-between;
-
 }
 .category-filter {
   background-color: #ffffffc7;
@@ -74,4 +73,43 @@
   border: none;
   padding: 6px 10px;
   border-radius: 4px;
+}
+.leftFilter-m{
+  display: none;
+}
+@media (max-width: 480px) {
+  .filter-search-section {
+    flex-direction: column;
+  }
+  .rightFilter {
+    flex-direction: column;
+    width: 100%;
+  }
+  .category-filter {
+    flex-direction: column;
+    width: 100%;
+  }
+  .search-wrapper {
+    width: 100%;
+  }
+  .projects-grid .col-6 {
+    width: 100% !important;
+  }
+  .webTemplate-img {
+    min-height: auto;
+  }
+  .header-title h2 {
+    font-size: 22px;
+  }
+  .search-container{
+    width: 100%;
+  }
+  .leftFilter-m {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .search-btn-m{
+    border: none;
+  }
 }

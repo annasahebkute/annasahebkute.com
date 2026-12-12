@@ -33,3 +33,10 @@
         color: #fff;
     }
 }
+
+
+@media screen and (max-width: 768px) {
+    .ak-menu_link {
+        padding: 10px 10px;
+    }
+}
