@@ -49,28 +49,33 @@ private updateBreadcrumbs(): void {
 }
 
 private buildBreadcrumb(route: ActivatedRoute, url: string = '', breadcrumbs: Breadcrumb[] = []): Breadcrumb[] {
-  const children: ActivatedRoute[] = route.children;
+  for (const child of route.children) {
+    const segments = child.snapshot.url;
+    let childUrl = url;
 
-  if (children.length === 0) {
-    return breadcrumbs;
-  }
+    segments.forEach((segment, index) => {
+      childUrl += `/${segment.path}`;
+      const isLastSegment = index === segments.length - 1;
+      const label = isLastSegment && child.snapshot.data['breadcrumb']
+        ? child.snapshot.data['breadcrumb']
+        : this.labelForSegment(segment.path);
 
-  for (const child of children) {
-    const routeURL: string = child.snapshot.url.map(segment => segment.path).join('/');
-    if (routeURL !== '') {
-      url += `/${routeURL}`;
-    }
+      const breadcrumbUrl = childUrl === '/mywork/application' ? '/mywork' : childUrl;
+      breadcrumbs.push({ label, url: breadcrumbUrl });
+    });
 
-    const label = child.snapshot.data['breadcrumb'];
-    if (label) {
-      breadcrumbs.push({ label, url: url || '/' });
-    }
-
-    // Recurse
-    return this.buildBreadcrumb(child, url, breadcrumbs);
+    this.buildBreadcrumb(child, childUrl, breadcrumbs);
   }
 
   return breadcrumbs;
+}
+
+private labelForSegment(segment: string): string {
+  const labels: { [key: string]: string } = {
+    mywork: 'My Work'
+  };
+
+  return labels[segment] || this.capitalize(segment);
 }
 
   private capitalize(text: string): string {
